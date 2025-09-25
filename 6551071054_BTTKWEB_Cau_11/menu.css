@@ -1,0 +1,109 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+}
+
+h2 {
+  color: darkblue;
+  margin-top: 40px;
+}
+
+.menu-ngang {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  background: orange;
+  overflow: hidden;
+}
+.menu-ngang li {
+  float: left;
+}
+.menu-ngang li a {
+  display: block;
+  padding: 12px 25px;
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+}
+.menu-ngang li a:hover {
+  background: #cc6600;
+}
+
+.title {
+  background: orange;
+  color: white;
+  text-align: center;
+  padding: 8px;
+  margin: 0;
+  width: 200px;
+}
+.menu-doc {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border: 1px solid #ccc;
+  width: 200px;
+}
+.menu-doc li a {
+  display: block;
+  padding: 10px;
+  text-decoration: none;
+  color: black;
+  border-bottom: 1px solid #ccc;
+}
+.menu-doc li a:hover {
+  background: #f2f2f2;
+}
+
+.menu-da-cap,
+.menu-da-cap ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  background: orange;
+}
+.menu-da-cap > li {
+  float: left;
+  position: relative;
+}
+.menu-da-cap li a {
+  display: block;
+  padding: 10px 20px;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+.menu-da-cap li a:hover {
+  background: #cc6600;
+}
+
+.menu-da-cap ul {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 200px;
+  background: #fff;
+  border: 1px solid #ccc;
+}
+.menu-da-cap ul li {
+  float: none;
+  background: #f9f9f9;
+}
+.menu-da-cap ul li a {
+  color: black;
+  font-weight: normal;
+}
+.menu-da-cap li:hover > ul {
+  display: block;
+}
+.menu-da-cap ul ul {
+  left: 100%;
+  top: 0;
+}
+
+.clearfix::after {
+  content: "";
+  display: block;
+  clear: both;
+}
