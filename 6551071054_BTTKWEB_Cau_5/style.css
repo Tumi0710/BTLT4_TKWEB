@@ -1,0 +1,41 @@
+body {
+    font-family: "Times New Roman", serif;
+    margin: 20px;
+}
+
+.title {
+    text-align: center;
+    color: red;
+    font-size: 26px;
+    margin-bottom: 20px;
+}
+
+table {
+    width: 90%;
+    margin: auto;
+    border-collapse: collapse;
+    font-size: 16px;
+    text-align: center;
+}
+
+table, th, td {
+    border: 1px solid red
+}
+
+thead th {
+    background-color: red;
+    color: white;
+    padding: 8px;
+}
+
+tbody th[rowspan] {
+    background-color:white;
+    color: red;
+    font-weight: bold;
+    width: 20%;
+}
+
+td:first-of-type {
+    text-align: left;
+    padding-left: 10px;
+}

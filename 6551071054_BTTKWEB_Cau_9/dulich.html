@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Đăng ký du lịch</title>
+  <link rel="stylesheet" href="dulich.css">
+</head>
+<body>
+  <div class="form-container">
+    <h2>Đăng ký du lịch</h2>
+    <form>
+      <table border="1" cellspacing="0" cellpadding="5">
+        <tr>
+          <td>Họ và tên</td>
+          <td><input type="text" name="hoten" value="Phạm Ngọc Cẩm Đào"></td>
+        </tr>
+        <tr>
+          <td>Địa chỉ</td>
+          <td><input type="text" name="diachi" value="227 Nguyễn Văn Cừ"></td>
+        </tr>
+        <tr>
+          <td>Điện thoại</td>
+          <td><input type="text" name="dienthoai" value="8351056"></td>
+        </tr>
+        <tr>
+          <td>Khách Việt Nam</td>
+          <td><input type="checkbox" name="vn" checked></td>
+        </tr>
+        <tr>
+          <td>Chọn tour</td>
+          <td>
+            <select name="tour">
+              <option selected>Buôn mê thuột - Gia lai - Kontum</option>
+              <option>Đà Lạt - Nha Trang</option>
+              <option>Huế - Đà Nẵng - Hội An</option>
+              <option>Hạ Long - Cát Bà</option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td>Phương tiện</td>
+          <td>
+            <input type="radio" name="pt" value="maybay"> Máy bay
+            <input type="radio" name="pt" value="xeoto" checked> Xe ô tô
+          </td>
+        </tr>
+        <tr>
+          <td>Số lượng đoàn khách</td>
+          <td>
+            <fieldset class="khung-so-luong">
+              Người lớn: <input type="number" name="nguoilon" value="6" style="width:60px;">
+              &nbsp;&nbsp;
+              Trẻ em: <input type="number" name="treem" value="4" style="width:60px;">
+            </fieldset>
+          </td>
+        </tr>
+        <tr>
+          <td>Ghi chú thêm</td>
+          <td>
+            <textarea name="ghichu" rows="2">Có 2 trẻ em dưới 6 tuổi
+Có 2 người ăn chay</textarea>
+          </td>
+        </tr>
+        <tr>
+          <td colspan="2" class="submit-row">
+            <button type="submit">Đồng ý</button>
+          </td>
+        </tr>
+        <tr>
+          <td colspan="2" class="success-msg">
+            Bạn đã đăng ký thành công!!!
+          </td>
+        </tr>
+      </table>
+    </form>
+  </div>
+</body>
+</html>

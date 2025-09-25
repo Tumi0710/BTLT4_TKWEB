@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Phiếu đăng ký khuyến mãi</title>
+  <link rel="stylesheet" href="dangky.css">
+</head>
+<body>
+  <div class="form-container">
+    <h2>Phiếu đăng ký tham gia chương trình khuyến mãi</h2>
+    <form id="regForm">
+      <table>
+        <tr>
+          <td>Họ và tên</td>
+          <td><input type="text" name="hoten" placeholder="Nhập họ và tên" required></td>
+        </tr>
+        <tr>
+          <td>Địa chỉ</td>
+          <td><input type="text" name="diachi" placeholder="Nhập địa chỉ" required></td>
+        </tr>
+        <tr>
+          <td>Điện thoại</td>
+          <td><input type="text" name="dienthoai" placeholder="Nhập số điện thoại" required></td>
+        </tr>
+        <tr>
+          <td>Phái</td>
+          <td>
+            <input type="radio" name="phai" value="Nam"> Nam
+            <input type="radio" name="phai" value="Nữ"> Nữ
+          </td>
+        </tr>
+        <tr>
+          <td>Nghề nghiệp</td>
+          <td>
+            <select name="nghenghiep">
+              <option>Giáo viên</option>
+              <option>Bác sĩ</option>
+              <option>Kỹ sư</option>
+              <option>Khác</option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td>Chọn sản phẩm tham gia</td>
+          <td>
+            <label><input type="checkbox" name="sanpham" value="Kem đánh răng"> Kem đánh răng</label><br>
+            <label><input type="checkbox" name="sanpham" value="Bột giặt"> Bột giặt</label><br>
+            <label><input type="checkbox" name="sanpham" value="Dầu gội đầu"> Dầu gội đầu</label><br>
+            <label><input type="checkbox" name="sanpham" value="Sữa tắm"> Sữa tắm</label>
+          </td>
+        </tr>
+        <tr>
+          <td>Số người dự đoán tham gia</td>
+          <td><input type="number" name="songuoi" placeholder="Nhập số dự đoán"></td>
+        </tr>
+        <tr>
+          <td colspan="2" class="submit-row">
+            <button type="submit">Đồng ý</button>
+          </td>
+        </tr>
+      </table>
+    </form>
+    <div id="result"></div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,35 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+.box {
+    border: 1px solid black;
+    padding: 15px;
+    width: 500px;
+    margin: auto;
+}
+
+h2 {
+    color: green;
+    text-align: center;
+    font-size: 24px;
+}
+
+p {
+    font-size: 16px;
+    margin: 10px 0;
+}
+
+.red {
+    color: red;
+}
+
+pre {
+    background-color: #f9f9f9;
+    border: 1px solid #ccc;
+    padding: 10px;
+    width: 60%;
+    margin: 5px auto;
+    font-family: "Courier New", monospace;
+}

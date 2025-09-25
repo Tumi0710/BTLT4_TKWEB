@@ -1,0 +1,43 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px
+}
+h1 {
+    color:green
+}
+h2 {
+    color:green
+}
+.title {
+    background-color: plum;
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold ;
+    color: rgb(255, 0, 166);
+    padding: 10px;
+}
+.content.yellow {
+    background-color: #ffffcc;
+    padding: 15px;
+    margin-top: 5px;
+}
+.blue {
+    color: blue;
+    text-align: center;
+    font-style: italic;
+}
+.pink {
+    color: deeppink;
+    text-align: center;
+    font-style: italic;
+}
+.green {
+    color: green;
+    text-align: center;
+    font-style: italic;
+}
+hr {
+    width: 50%;
+    margin: 10px auto;
+    border: 1px solid gray;
+}

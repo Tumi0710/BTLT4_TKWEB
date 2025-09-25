@@ -1,0 +1,65 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.form-container {
+  border: 1px solid #666;
+  padding: 15px;
+  background: #eaffea;
+  width: 500px;
+}
+
+h2 {
+  text-align: center;
+  color: green;
+  margin-bottom: 15px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+td {
+  padding: 5px;
+  vertical-align: middle;
+}
+
+input[type="text"],
+input[type="number"],
+select {
+  width: 95%;
+  padding: 3px;
+  border: 1px solid #666;
+}
+
+select[multiple] {
+  height: 70px;
+}
+
+.submit-row {
+  text-align: center;
+  background: #cfeefc;
+}
+
+button {
+  padding: 5px 15px;
+  border: 1px solid #333;
+  background: #eee;
+  cursor: pointer;
+}
+
+#result {
+  text-align: center;
+  margin-top: 10px;
+}
+
+.success {
+  color: red;
+  font-weight: bold;
+}

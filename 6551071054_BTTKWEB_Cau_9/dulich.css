@@ -1,0 +1,78 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.form-container {
+  background: #ffffcc; /* vàng nhạt */
+  padding: 10px;
+  border: 1px solid #333;
+  width: 600px;
+}
+
+h2 {
+  text-align: center;
+  color: #004080;
+  margin-bottom: 10px;
+}
+
+table {
+  width: 100%;
+  border: 1px solid #333;
+  border-collapse: collapse;
+  background: #ffffcc;
+}
+
+td {
+  padding: 6px;
+  border: 1px solid #333;
+}
+
+input[type="text"],
+input[type="number"],
+select,
+textarea {
+  width: 95%;
+  padding: 3px;
+  border: 1px solid #666;
+}
+
+textarea {
+  resize: none;
+}
+
+.group-box {
+  border: 1px solid brown;
+  padding: 8px;
+  background: #fff;
+}
+
+.group-box legend {
+  color: brown;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.submit-row {
+  text-align: center;
+  background: #fdf3c1;
+}
+
+button {
+  padding: 5px 15px;
+  border: 1px solid #333;
+  background: #eee;
+  cursor: pointer;
+}
+
+.success-msg {
+  text-align: center;
+  color: orange;
+  font-weight: bold;
+  padding-top: 5px;
+  background: #ffffcc;
+}
